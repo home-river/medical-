@@ -30,7 +30,7 @@ data = [
 plasma_exchange = [302, 306, 309, 312]
 eculizumab = [306, 309, 312]
 
-fig, ax = plt.subplots(figsize=(12, 8))
+fig, ax = plt.subplots(figsize=(12, 6))
 
 plasma_y = len(data) - 2
 eculizumab_y = len(data) - 1
@@ -48,7 +48,7 @@ ax.set_yticks(range(len(data)))
 ax.set_yticklabels([d[0] for d in data], fontsize=FONT_LABEL)
 
 # ===== 扩展Y轴 =====
-ax.set_ylim(-0.5, len(data) + 0.3)
+ax.set_ylim(-0.5, len(data))
 
 # ===== 血浆置换 =====
 for x in plasma_exchange:
@@ -72,7 +72,7 @@ ax.tick_params(axis='x', labelsize=FONT_TICK)
 ax.grid(axis='x', linestyle='--', alpha=0.4)
 
 # ===== ⭐关键：给底部留空间 =====
-plt.subplots_adjust(bottom=0.15)
+plt.subplots_adjust(bottom=0.2)
 
 # ===== 图注（现在一定能显示）=====
 fig.text(
